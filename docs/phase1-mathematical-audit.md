@@ -59,7 +59,7 @@ variance is not divided by $n$ inside this function. Only
 `hac_sharpe_standard_error` applies
 
 $$
-\widehat{\operatorname{Var}}(\widehat S)=\widehat\Omega/n,
+\widehat{\mathop{\mathrm{Var}}\nolimits}(\widehat S)=\widehat\Omega/n,
 \qquad
 \widehat{SE}(\widehat S)=\sqrt{\widehat\Omega/n}.
 $$
@@ -102,7 +102,7 @@ For skewness $\gamma_3$ and raw kurtosis $\gamma_4$, IID non-Gaussian
 delta-method variance is approximated by
 
 $$
-\operatorname{Var}(\widehat S)
+\mathop{\mathrm{Var}}\nolimits(\widehat S)
 \approx\frac{1-\gamma_3S+(\gamma_4-1)S^2/4}{n}.
 $$
 

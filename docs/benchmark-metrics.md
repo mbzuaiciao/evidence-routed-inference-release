@@ -48,7 +48,7 @@ never enter ordinary coverage or width denominators.
 Routing regret is
 
 $$
-\operatorname{Regret}
+\mathop{\mathrm{Regret}}\nolimits
 =
 L(\text{selected action})-L(\text{oracle action}).
 $$

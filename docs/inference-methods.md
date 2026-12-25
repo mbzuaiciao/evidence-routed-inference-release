@@ -8,11 +8,11 @@ network service, agent framework, or global random state is involved.
 For sample size $n$, Phase 1 uses
 
 $$
-\widehat{\operatorname{Var}}(\widehat S)
+\widehat{\mathop{\mathrm{Var}}\nolimits}(\widehat S)
 = \frac{1 + \widehat S^2/2}{n},
 \qquad
 \widehat{SE}(\widehat S)
-= \sqrt{\widehat{\operatorname{Var}}(\widehat S)}.
+= \sqrt{\widehat{\mathop{\mathrm{Var}}\nolimits}(\widehat S)}.
 $$
 
 A two-sided plug-in confidence interval evaluates the variance at the observed
@@ -37,7 +37,7 @@ kurtosis $\widehat\gamma_4$, computed from central moments with denominator
 $n$, the non-Gaussian IID variance approximation is
 
 $$
-\widehat{\operatorname{Var}}_M(\widehat S)
+\widehat{\mathop{\mathrm{Var}}\nolimits}_M(\widehat S)
 = \frac{1-\widehat\gamma_3\widehat S
 +(\widehat\gamma_4-1)\widehat S^2/4}{n}.
 $$
@@ -48,7 +48,7 @@ is
 
 $$
 PSR(S_0)=\Phi\!\left(\frac{\widehat S-S_0}
-{\sqrt{\widehat{\operatorname{Var}}_M(\widehat S)}}\right).
+{\sqrt{\widehat{\mathop{\mathrm{Var}}\nolimits}_M(\widehat S)}}\right).
 $$
 
 Despite its name, PSR is a frequentist normal-approximation probability. It is
@@ -127,7 +127,7 @@ The asymptotic null rejection threshold and alternative power are
 $$
 c_\alpha=S_0+z_{1-\alpha}SE_0,
 \qquad
-\operatorname{Power}=\Phi\!\left(\frac{S_1-c_\alpha}{SE_1}\right).
+\mathop{\mathrm{Power}}\nolimits=\Phi\!\left(\frac{S_1-c_\alpha}{SE_1}\right).
 $$
 
 `minimum_sample_length` performs a bounded monotone integer search for the
